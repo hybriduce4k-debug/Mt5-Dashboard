@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8fc">
+    <meta name="description" content="Local dashboard for PipLab's simulated MT5 market bot.">
+    <title>PipLab Bot Dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="PipLab Bot home">
+          <span class="brand-mark">P</span>
+          <span><strong>PipLab</strong><small>BOT CONTROL</small></span>
+        </a>
+        <div id="connection-pill" class="connection-pill" role="status">
+          <span class="connection-dot"></span>
+          <span id="connection-label">Connecting</span>
+        </div>
+      </header>
+
+      <main id="main-content" tabindex="-1"></main>
+
+      <nav class="bottom-nav" aria-label="Dashboard sections">
+        <button class="nav-item active" data-tab="bot" aria-current="page">
+          <span aria-hidden="true">✦</span><small>Bot</small>
+        </button>
+        <button class="nav-item" data-tab="settings">
+          <span aria-hidden="true">⚙</span><small>Settings</small>
+        </button>
+        <button class="nav-item" data-tab="account">
+          <span aria-hidden="true">▣</span><small>Account</small>
+        </button>
+        <button class="nav-item" data-tab="stats">
+          <span aria-hidden="true">▥</span><small>Stats</small>
+        </button>
+      </nav>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
